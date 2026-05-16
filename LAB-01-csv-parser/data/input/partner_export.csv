@@ -1,0 +1,10 @@
+id,date,party,amount,ccy,note
+P-001,"Mar 15, 2024",Acme Corp,1500.00,USD,invoice 42
+P-002,15/03/2024,Beta LLC,-300.50,USD,refund
+P-003,"Mar 16, 2024",Gamma Inc,200.00,EUR,
+P-001,"Mar 15, 2024",Acme Corp,1500.00,USD,duplicate
+P-004,17/03/2024,Delta Co,-450.00,USD,
+P-005,"Mar 18, 2024",Epsilon Ltd,10000.00,GBP,settlement
+,"Mar 19, 2024",Bad Co,100.00,USD,no id
+P-006,garbage-date,Zeta Inc,50.00,USD,bad date
+P-007,"Mar 19, 2024",Eta Co,not-a-number,USD,bad amount

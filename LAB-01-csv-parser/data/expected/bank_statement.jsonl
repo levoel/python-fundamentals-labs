@@ -1,0 +1,5 @@
+{"transaction_id": "TX-1001", "occurred_at": "2024-03-15T11:30:00Z", "source": "bank", "counterparty": "ACME Corp", "amount": "5000.00", "currency": "USD", "direction": "in", "description": "transfer in"}
+{"transaction_id": "TX-1002", "occurred_at": "2024-03-15T12:00:00Z", "source": "bank", "counterparty": "Beta LLC", "amount": "1200.50", "currency": "USD", "direction": "out", "description": "Перевод на оплату:\nдоговор № 42\nот 01.03.2024"}
+{"transaction_id": "TX-1003", "occurred_at": "2024-03-16T06:15:00Z", "source": "bank", "counterparty": "Gamma Inc", "amount": "750.25", "currency": "EUR", "direction": "in", "description": null}
+{"transaction_id": "TX-1004", "occurred_at": "2024-03-16T09:00:00Z", "source": "bank", "counterparty": "Delta Co", "amount": "3300.00", "currency": "USD", "direction": "out", "description": "wire payment"}
+{"transaction_id": "TX-1005", "occurred_at": "2024-03-17T08:45:00Z", "source": "bank", "counterparty": "Epsilon Ltd", "amount": "10000.00", "currency": "GBP", "direction": "in", "description": "settlement"}

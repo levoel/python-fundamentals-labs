@@ -1,0 +1,10 @@
+﻿tx_id,timestamp,counterparty,debit,credit,currency,memo
+TX-1001,2024-03-15T14:30:00+03:00,ACME Corp,,5000.00,USD,transfer in
+TX-1002,2024-03-15T15:00:00+03:00,Beta LLC,1200.50,,USD,"Перевод на оплату:
+договор № 42
+от 01.03.2024"
+TX-1003,2024-03-16T09:15:00+03:00,Gamma Inc,,750.25,EUR,
+TX-1004,2024-03-16T12:00:00+03:00,Delta Co,3300.00,,USD,wire payment
+TX-1005,2024-03-17T08:45:00+00:00,Epsilon Ltd,,10000.00,GBP,settlement
+TX-1006,2024-03-17T09:00:00+03:00,Bad Co,100.00,200.00,USD,wrong row
+TX-1007,2024-03-17 10:00:00,No TZ,,50.00,USD,tz missing

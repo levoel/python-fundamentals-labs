@@ -1,0 +1,2 @@
+{"reason": "ValueError: both debit and credit filled", "raw_row": {"tx_id": "TX-1006", "timestamp": "2024-03-17T09:00:00+03:00", "counterparty": "Bad Co", "debit": "100.00", "credit": "200.00", "currency": "USD", "memo": "wrong row"}}
+{"reason": "ValueError: timestamp must include timezone", "raw_row": {"tx_id": "TX-1007", "timestamp": "2024-03-17 10:00:00", "counterparty": "No TZ", "debit": "", "credit": "50.00", "currency": "USD", "memo": "tz missing"}}

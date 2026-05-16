@@ -1,0 +1,3 @@
+{"reason": "ValueError: empty id", "raw_row": {"id": "", "date": "Mar 19, 2024", "party": "Bad Co", "amount": "100.00", "ccy": "USD", "note": "no id"}}
+{"reason": "ParserError: Unknown string format: garbage-date", "raw_row": {"id": "P-006", "date": "garbage-date", "party": "Zeta Inc", "amount": "50.00", "ccy": "USD", "note": "bad date"}}
+{"reason": "InvalidOperation: [<class 'decimal.ConversionSyntax'>]", "raw_row": {"id": "P-007", "date": "Mar 19, 2024", "party": "Eta Co", "amount": "not-a-number", "ccy": "USD", "note": "bad amount"}}

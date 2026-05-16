@@ -1,0 +1,5 @@
+{"transaction_id": "P-001", "occurred_at": "2024-03-15T00:00:00Z", "source": "partner", "counterparty": "Acme Corp", "amount": "1500.00", "currency": "USD", "direction": "in", "description": "invoice 42"}
+{"transaction_id": "P-002", "occurred_at": "2024-03-15T00:00:00Z", "source": "partner", "counterparty": "Beta LLC", "amount": "300.50", "currency": "USD", "direction": "out", "description": "refund"}
+{"transaction_id": "P-003", "occurred_at": "2024-03-16T00:00:00Z", "source": "partner", "counterparty": "Gamma Inc", "amount": "200.00", "currency": "EUR", "direction": "in", "description": null}
+{"transaction_id": "P-004", "occurred_at": "2024-03-17T00:00:00Z", "source": "partner", "counterparty": "Delta Co", "amount": "450.00", "currency": "USD", "direction": "out", "description": null}
+{"transaction_id": "P-005", "occurred_at": "2024-03-18T00:00:00Z", "source": "partner", "counterparty": "Epsilon Ltd", "amount": "10000.00", "currency": "GBP", "direction": "in", "description": "settlement"}

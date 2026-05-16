@@ -1,0 +1,5 @@
+{"transaction_id": "ДОК-0001", "occurred_at": "2024-03-15T06:12:00Z", "source": "1c", "counterparty": "ООО Ромашка", "amount": "1234.56", "currency": "RUB", "direction": "in", "description": "оплата по счёту"}
+{"transaction_id": "ДОК-0002", "occurred_at": "2024-03-15T08:45:30Z", "source": "1c", "counterparty": "ИП Иванов И. И.", "amount": "500.00", "currency": "RUB", "direction": "out", "description": "услуги"}
+{"transaction_id": "ДОК-0003", "occurred_at": "2024-03-16T05:00:00Z", "source": "1c", "counterparty": "ООО Лютик", "amount": "12345.67", "currency": "RUB", "direction": "in", "description": null}
+{"transaction_id": "ДОК-0004", "occurred_at": "2024-03-16T14:30:00Z", "source": "1c", "counterparty": "ЗАО Северная Звезда", "amount": "999.99", "currency": "EUR", "direction": "out", "description": "комиссия"}
+{"transaction_id": "ДОК-0005", "occurred_at": "2024-03-17T07:00:00Z", "source": "1c", "counterparty": "ООО Гладиолус", "amount": "2500.00", "currency": "USD", "direction": "in", "description": "возврат"}
